@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "156244454322",
+    "project_id": "courseapp-73d27",
+    "storage_bucket": "courseapp-73d27.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:156244454322:android:9eeaae35b33d6c7ec812ab",
+        "android_client_info": {
+          "package_name": "com.dootech.course_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyABp041ceSEtwpW63DFHm4HUFY7g0_V3OU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
